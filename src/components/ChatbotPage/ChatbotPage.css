@@ -660,12 +660,13 @@
     }
 
     .chat-body{
+        height:400px;
         padding:22px;
     }
 
     .chat-input{
-        padding:20px;
-        gap:10px;
+        padding:5px;
+        gap:4px;
     }
 
     .chat-input input{
@@ -673,7 +674,21 @@
     }
 
     .suggestions{
-        padding:0 20px 20px;
+        /* display:none; */
+        overflow:hidden;
+        display:flex;
+        
+        justify-content:center;
+        /* width:80%; */
+        height:80px;
+        /* flex-wrap: wrap; */
+        flex-direction:column;
+        gap: 30px;
+        padding:20px 60px 20px 30px;
+    }
+    
+    .text-input{
+        width:180px;
     }
 
     .message-content{
@@ -694,6 +709,10 @@
 
     .chatbot-hero h1{
         font-size:2rem;
+    }
+    .suggestions{
+    display: none;
+
     }
 
     .chatbot-hero p{
@@ -733,13 +752,13 @@
     }
 
     .icon-btn{
-        width:42px;
-        height:42px;
+        width:82px;
+        height: 32px;
     }
 
     .send-btn{
-        width:48px;
-        height:48px;
+        width:80px;
+        height:30px;
     }
 
 }

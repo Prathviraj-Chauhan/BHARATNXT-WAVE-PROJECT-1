@@ -23,7 +23,20 @@
         radial-gradient(circle at bottom right,#dbeafe 0%,transparent 35%),
         #f8fafc;
     color:#1e293b;
-    overflow:hidden;
+    overflow-x:hidden;
+}
+
+.hero-section,
+.services-section,
+.workflow-section,
+.why-section,
+.cta-section,
+.hero-content,
+.hero-stats,
+.service-card,
+.workflow-card,
+.highlight-card{
+    min-width:0;
 }
 
 /* ==========================
@@ -76,6 +89,7 @@
     color:#475569;
     line-height:1.9;
     max-width:650px;
+    overflow-wrap:anywhere;
 }
 
 /* ==========================
@@ -163,6 +177,7 @@
     color:#64748b;
     line-height:1.7;
     font-size:.95rem;
+    overflow-wrap:anywhere;
 }
 
 /* ==========================
@@ -271,6 +286,7 @@
     color:#64748b;
     line-height:1.8;
     font-size:.97rem;
+    overflow-wrap:anywhere;
 }
 
 /* ===================================================
@@ -330,6 +346,7 @@
 .workflow-card p{
     color:#64748b;
     line-height:1.8;
+    overflow-wrap:anywhere;
 }
 
 /* connector line */
@@ -442,6 +459,7 @@
     line-height:1.9;
     margin-bottom:30px;
     max-width:600px;
+    overflow-wrap:anywhere;
 }
 
 .why-left ul{
@@ -498,6 +516,7 @@
 .highlight-card p{
     line-height:1.9;
     opacity:.95;
+    overflow-wrap:anywhere;
 }
 
 /* ===================================================
@@ -558,6 +577,7 @@
     opacity:.9;
     margin-bottom:35px;
     font-size:1.05rem;
+    overflow-wrap:anywhere;
 }
 
 .cta-section .primary-btn{
@@ -606,6 +626,13 @@
 
     .hero-description{
         max-width:700px;
+    }
+
+    .hero-buttons button,
+    .primary-btn,
+    .secondary-btn{
+        width:100%;
+        justify-content:center;
     }
 
     .services-grid{
@@ -675,12 +702,6 @@
     .hero-buttons{
         flex-direction:column;
         width:100%;
-    }
-
-    .primary-btn,
-    .secondary-btn{
-        width:100%;
-        justify-content:center;
     }
 
     .highlight-card{

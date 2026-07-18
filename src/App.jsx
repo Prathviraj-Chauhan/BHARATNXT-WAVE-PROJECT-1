@@ -16,6 +16,12 @@ import {
 
 function App() {
   const [activePage, setActivePage] = useState("home");
+  const [menuOpen, setMenuOpen] = useState(false);
+
+  const handlePageChange = (page) => {
+    setActivePage(page);
+    setMenuOpen(false);
+  };
 
   return (
     <main className="app-shell">
@@ -30,7 +36,9 @@ function App() {
 
           <div
             className="site-brand"
-            onClick={() => setActivePage("home")}
+            onClick={() => handlePageChange("home")}
+            role="button"
+            tabIndex={0}
           >
 
             <div className="brand-icon">
@@ -53,45 +61,66 @@ function App() {
 
           {/* NAVIGATION */}
 
-          <nav className="site-nav">
-
+          <div className="site-nav">
             <button
-              className={`site-nav-button ${
-                activePage === "home" ? "is-active" : ""
-              }`}
-              onClick={() => setActivePage("home")}
+              className="site-menu-button"
+              onClick={() => setMenuOpen((open) => !open)}
+              aria-expanded={menuOpen}
+              aria-haspopup="menu"
+              aria-label="Open page menu"
             >
-              <FaHome />
-              <span>Home</span>
+              <span className="menu-dots" aria-hidden="true">
+                <span />
+                <span />
+                <span />
+              </span>
+              <span className="menu-label">Menu</span>
             </button>
 
-            <button
-              className={`site-nav-button ${
-                activePage === "chatbot" ? "is-active" : ""
-              }`}
-              onClick={() => setActivePage("chatbot")}
-            >
-              <FaRobot />
-              <span>Chatbot</span>
-            </button>
+            {menuOpen && (
+              <div className="site-menu-dropdown" role="menu" aria-label="Page menu">
+                <button
+                  className={`site-menu-item ${
+                    activePage === "home" ? "is-active" : ""
+                  }`}
+                  onClick={() => handlePageChange("home")}
+                >
+                  <FaHome />
+                  <span>Home</span>
+                </button>
 
-            <button
-              className={`site-nav-button ${
-                activePage === "contact" ? "is-active" : ""
-              }`}
-              onClick={() => setActivePage("contact")}
-            >
-              <FaEnvelope />
-              <span>Contact</span>
-            </button>
+                <button
+                  className={`site-menu-item ${
+                    activePage === "chatbot" ? "is-active" : ""
+                  }`}
+                  onClick={() => handlePageChange("chatbot")}
+                >
+                  <FaRobot />
+                  <span>Chatbot</span>
+                </button>
 
-          </nav>
+                <button
+                  className={`site-menu-item ${
+                    activePage === "contact" ? "is-active" : ""
+                  }`}
+                  onClick={() => handlePageChange("contact")}
+                >
+                  <FaEnvelope />
+                  <span>Contact</span>
+                </button>
+              </div>
+
+              
+              
+            )}
+            
+          </div>
 
           {/* CTA BUTTON */}
 
-          <button
+           <button
             className="header-cta"
-            onClick={() => setActivePage("chatbot")}
+            onClick={() => handlePageChange("chatbot")}
           >
 
             Get Started
@@ -99,6 +128,8 @@ function App() {
             <FaArrowRight />
 
           </button>
+
+         
 
         </div>
 

@@ -533,6 +533,13 @@
 }
 
 @media(max-width:768px){
+    .info-card{
+        padding:38px 30px 10px 30px;
+        display:flex;
+        align-items:center;
+        justify-content: space-between;
+        text-align: center;
+    }
 
     .contact-page{
         padding:40px 20px;
@@ -583,6 +590,9 @@
     }
 
     .info-card{
+        display:flex;
+        flex-direction:column;
+        text-align:center;
         padding:24px;
     }
 

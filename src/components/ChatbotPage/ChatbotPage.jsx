@@ -14,7 +14,7 @@ import {
 
 function ChatbotPage() {
   return (
-    <section className="chatbot-page">
+    <section className="chatbot-page" id="chatbot-page">
       {/* HERO */}
 
       <div className="chatbot-hero">
@@ -147,6 +147,7 @@ function ChatbotPage() {
             </button>
 
             <input
+            className="text-input"
               type="text"
               placeholder="Ask something about government schemes..."
             />

@@ -1,4 +1,7 @@
 import "./HomePage.css";
+import ChatbotPage from "../ChatbotPage/ChatbotPage";
+import { useState } from "react";
+
 
 import {
   FaArrowRight,
@@ -11,7 +14,11 @@ import {
 } from "react-icons/fa";
 
 function HomePage() {
+   const [activePage, setActivePage] = useState("home");
+
   return (
+
+    
     <section className="home-page">
       {/* Hero Section */}
 
@@ -34,11 +41,11 @@ function HomePage() {
 
           <div className="hero-buttons">
             <button className="primary-btn">
-              Explore Schemes
+              <a href="#chatbot-page">Explore Schemes</a>
               <FaArrowRight />
             </button>
 
-            <button className="secondary-btn">Learn More</button>
+            <button className="secondary-btn">   <a href="#services-section"> Learn More   </a></button>
           </div>
         </div>
 
@@ -67,7 +74,7 @@ function HomePage() {
 
       {/* Features */}
 
-      <section className="services-section">
+      <section className="services-section" id="services-section">
         <div className="section-heading">
           <span>OUR SERVICES</span>
           <h2>Everything You Need in One Place</h2>
