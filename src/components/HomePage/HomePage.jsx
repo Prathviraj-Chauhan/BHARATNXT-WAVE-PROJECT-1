@@ -41,7 +41,7 @@ function HomePage() {
 
           <div className="hero-buttons">
             <button className="primary-btn">
-              <a href="#chatbot-page">Explore Schemes</a>
+              Explore Schemes
               <FaArrowRight />
             </button>
 
