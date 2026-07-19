@@ -12,6 +12,8 @@ import {
   FaRobot,
   FaEnvelope,
   FaArrowRight,
+  FaBars,
+  FaTimes,
 } from "react-icons/fa";
 
 function App() {
@@ -25,13 +27,10 @@ function App() {
 
   return (
     <main className="app-shell">
-
       {/* ================= HEADER ================= */}
 
       <header className="site-header">
-
         <div className="header-container">
-
           {/* LOGO */}
 
           <div
@@ -40,45 +39,32 @@ function App() {
             role="button"
             tabIndex={0}
           >
-
             <div className="brand-icon">
               <FaLandmark />
             </div>
 
             <div>
-
-              <h2 className="site-brand-name">
-                SchemeFinder AI
-              </h2>
+              <h2 className="site-brand-name">SchemeFinder AI</h2>
 
               <p className="site-title">
                 AI Powered Government Scheme Assistant
               </p>
-
             </div>
-
           </div>
 
           {/* NAVIGATION */}
 
-          <div className="site-nav">
-            <button
-              className="site-menu-button"
-              onClick={() => setMenuOpen((open) => !open)}
-              aria-expanded={menuOpen}
-              aria-haspopup="menu"
-              aria-label="Open page menu"
-            >
-              <span className="menu-dots" aria-hidden="true">
-                <span />
-                <span />
-                <span />
-              </span>
-              <span className="menu-label">Menu</span>
-            </button>
+          <div className="header-actions">
+            <div className="site-nav">
+              <button
+                className={`site-menu-button ${menuOpen ? "active" : ""}`}
+                onClick={() => setMenuOpen(!menuOpen)}
+              >
+                {menuOpen ? <FaTimes /> : <FaBars />}
+                <span>Menu</span>
+              </button>
 
-            {menuOpen && (
-              <div className="site-menu-dropdown" role="menu" aria-label="Page menu">
+              <div className={`site-menu-dropdown ${menuOpen ? "show" : ""}`}>
                 <button
                   className={`site-menu-item ${
                     activePage === "home" ? "is-active" : ""
@@ -109,48 +95,32 @@ function App() {
                   <span>Contact</span>
                 </button>
               </div>
+            </div>
 
-              
-              
-            )}
-            
+            <button
+              className="header-cta"
+              onClick={() => handlePageChange("chatbot")}
+            >
+              Get Started
+              <FaArrowRight />
+            </button>
           </div>
-
-          {/* CTA BUTTON */}
-
-           <button
-            className="header-cta"
-            onClick={() => handlePageChange("chatbot")}
-          >
-
-            Get Started
-
-            <FaArrowRight />
-
-          </button>
-
-         
-
         </div>
-
       </header>
 
       {/* ================= PAGE CONTENT ================= */}
 
       <div className="app-content">
-
         {activePage === "home" && <HomePage />}
 
         {activePage === "chatbot" && <ChatbotPage />}
 
         {activePage === "contact" && <ContactPage />}
-
       </div>
 
       {/* ================= FOOTER ================= */}
 
       <SiteFooter />
-
     </main>
   );
 }
