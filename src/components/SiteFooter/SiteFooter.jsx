@@ -141,7 +141,7 @@ function SiteFooter() {
             <FaEnvelope />
 
             <span>
-              support@govassistant.com
+              info@bharatnxtwave.com
             </span>
 
           </div>
@@ -151,7 +151,7 @@ function SiteFooter() {
             <FaPhoneAlt />
 
             <span>
-              +91 98765 43210
+              +91 7906032374
             </span>
 
           </div>
@@ -161,7 +161,7 @@ function SiteFooter() {
             <FaMapMarkerAlt />
 
             <span>
-              New Delhi, India
+             sec-63 - Noida, India
             </span>
 
           </div>
