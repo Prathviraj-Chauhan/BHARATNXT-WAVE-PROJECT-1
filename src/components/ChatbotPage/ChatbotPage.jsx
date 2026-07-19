@@ -17,7 +17,7 @@ function ChatbotPage() {
     <section className="chatbot-page" id="chatbot-page">
       {/* HERO */}
 
-      <div className="chatbot-hero">
+      {/* <div className="chatbot-hero">
         <span className="chatbot-badge">AI Government Scheme Assistant</span>
 
         <h1>
@@ -30,7 +30,7 @@ function ChatbotPage() {
           eligibility, and required documents. The assistant provides quick,
           easy-to-understand guidance.
         </p>
-      </div>
+      </div> */}
 
       {/* MAIN GRID */}
 
@@ -165,7 +165,7 @@ function ChatbotPage() {
         {/* SIDEBAR */}
 
         <aside className="chat-sidebar">
-          <div className="sidebar-card">
+          {/* <div className="sidebar-card">
             <h3>Capabilities</h3>
 
             <div className="feature">
@@ -207,7 +207,7 @@ function ChatbotPage() {
                 <p>Receive instant answers.</p>
               </div>
             </div>
-          </div>
+          </div> */}
 
           <div className="sidebar-card">
             <h3>Popular Questions</h3>

@@ -72,7 +72,7 @@
 }
 
 .hero-title{
-    font-size:clamp(3rem,5vw,5rem);
+    font-size:clamp(3rem,2vw,5rem);
     font-weight:800;
     line-height:1.05;
     color:#0f172a;
@@ -509,12 +509,14 @@
 .highlight-card h3{
     font-size:2.5rem;
     line-height:1;
+    color: white;
 
     margin-bottom:20px;
 }
 
 .highlight-card p{
     line-height:1.9;
+    font-size:1.1rem;
     opacity:.95;
     overflow-wrap:anywhere;
 }
