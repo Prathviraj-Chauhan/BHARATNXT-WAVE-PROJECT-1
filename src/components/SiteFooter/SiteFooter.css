@@ -10,8 +10,9 @@
 
 .site-footer{
     position:relative;
+    margin-bottom: 0;
     overflow:hidden;
-    margin-top:100px;
+    margin-top:0px;
     background:linear-gradient(135deg,#0f172a,#1e293b,#0f172a);
     color:#ffffff;
     padding:80px 60px 30px;
