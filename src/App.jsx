@@ -27,7 +27,7 @@ function App() {
 
   return (
     <main className="app-shell">
-      {/* ================= HEADER ================= */}
+      {/* HEADER  */}
 
       <header className="site-header">
         <div className="header-container">
@@ -35,16 +35,17 @@ function App() {
 
           <div
             className="site-brand"
-            onClick={() => handlePageChange("home")}
-            role="button"
-            tabIndex={0}
+            // onClick={() => handlePageChange("home")}
+            // role="button"
+            // tabIndex={0}
           >
             <div className="brand-icon">
-              <FaLandmark />
+              {/* <FaLandmark /> */}
+              <img className="brandlogo" src="logo(1).png" alt="logo" srcset="" />
             </div>
 
             <div>
-              <h2 className="site-brand-name">SchemeFinder AI</h2>
+              <h2 className="site-brand-name">SchemeFinder </h2>
 
               <p className="site-title">
                 AI Powered Government Scheme Assistant
